@@ -1,7 +1,7 @@
 interface:
   display_name: "KK中国风PPT：宋代美学版"
-  short_description: "生成宋代美学 PPTX、PDF 与网页 PPT 三件套。"
+  short_description: "用整页视觉图生成宋代美学 PPT 三件套。"
   brand_color: "#6F5A3A"
-  default_prompt: "Use $kk-chinese-style-ppt-song-aesthetics to create a Song Dynasty aesthetics presentation with PPTX, PDF, and web PPT delivery."
+  default_prompt: "Use $kk-chinese-style-ppt-song-aesthetics to create a Song Dynasty aesthetics presentation using full-slide 16:9 images, then package it as PPTX, PDF, and web PPT."
 policy:
   allow_implicit_invocation: true

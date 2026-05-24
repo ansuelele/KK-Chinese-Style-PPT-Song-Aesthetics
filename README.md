@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/28193399/README.md)
 # KK中国风PPT生成系统：宋代美学版
 
 > 一个面向多智能体的中国风 PPT 生成系统包，用于生成宋代美学风格的 PPTX、PDF、网页 PPT 三件套。
